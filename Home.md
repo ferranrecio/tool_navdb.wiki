@@ -21,3 +21,16 @@ Futhermore, some tables like mdl_user, mdl_course, mdl_course_modules... has a d
 * mdl_user entry: login as, view profile, delete user, go to user's mdl_role_assignments DB records...
 * mdl_course: view course, settings, delete course, go to mdl_role_assignments for this course DB records...
 
+## Dynamic table list
+
+[[images/Selection_003.png]]
+
+## Assisted SQL filter generator
+
+[[images/Selection_004.png]]
+
+## Smart record visualization
+
+[[images/Selection_006.png]]
+
+
