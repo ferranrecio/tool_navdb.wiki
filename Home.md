@@ -33,4 +33,8 @@ Futhermore, some tables like mdl_user, mdl_course, mdl_course_modules... has a d
 
 [[images/Selection_006.png]]
 
+# More information
+
+* [[Plugin roadmap|Roadmap]]
+
 
