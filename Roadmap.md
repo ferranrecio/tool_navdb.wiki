@@ -2,6 +2,7 @@
 
 Under development:
 * Acceptance tests
+* Privacy implementation
 * New option to copy all current selection IDs into clipboard
 
 Future developments:
